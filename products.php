@@ -2,7 +2,6 @@
 header("Access-Control-Allow-Origin: *");
 header("Content-Type: application/json");
 
-// Your products data
 $products = [
   [
     "id" => 1,
@@ -65,5 +64,6 @@ $products = [
     "image" => "http://localhost/bakery-api/images/baguette.jpg"
   ]
 ];
+
 
 echo json_encode($products);
